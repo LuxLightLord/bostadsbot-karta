@@ -1,0 +1,21 @@
+html, body, #map { height: 100%; margin: 0; }
+body { font: 15px/1.4 system-ui, sans-serif; }
+#bar {
+  position: fixed; z-index: 1000; left: 50%; bottom: 28px; transform: translateX(-50%);
+  width: max-content; max-width: calc(100% - 48px); box-sizing: border-box; padding: 8px 14px;
+  background: #fff; color: #222; border-radius: 10px; box-shadow: 0 1px 6px #0006; text-align: center;
+}
+#bar button { font: inherit; border: 0; background: none; color: #0b62c4; padding: 4px; cursor: pointer; }
+.pin span {
+  display: grid; place-items: center; width: 32px; height: 32px; box-sizing: border-box;
+  border: 2px solid #fff; border-radius: 50%; background: #0b62c4; color: #fff;
+  font-weight: 700; box-shadow: 0 1px 5px #0008;
+}
+.pin.approximate span { background: #8a5a00; }
+.pin.several span { background: #143a66; }
+.leaflet-popup-content { font: 14px/1.4 system-ui, sans-serif; margin: 12px 14px; }
+.leaflet-popup-content h2 { font-size: 16px; margin: 0 16px 2px 0; }
+.leaflet-popup-content p { margin: 2px 0; }
+.home { border-top: 1px solid #ddd; margin-top: 8px; padding-top: 8px; }
+.home.chosen { border-left: 4px solid #0b62c4; padding-left: 8px; }
+.muted { color: #666; }
