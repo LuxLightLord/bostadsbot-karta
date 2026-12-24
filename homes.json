@@ -37,24 +37,6 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Fabriksgatan+38%2C+G%C3%B6teborg"
   },
   {
-   "id": 3,
-   "title": "Doktor Forselius Backe 38",
-   "address": "Doktor Forselius Backe 38",
-   "area": "Guldheden",
-   "lat": 57.6780926,
-   "lon": 11.9802331,
-   "approximate": false,
-   "rent": 3567,
-   "rooms": 1.0,
-   "size": 22.4,
-   "furnished": null,
-   "move_in": "2027-02-01",
-   "apply_by": "2026-12-24",
-   "source": "Boplats",
-   "url": "https://boplats.se/objekt/1hand/6B290917FC59348BCF04B08B",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Doktor+Forselius+Backe+38%2C+G%C3%B6teborg"
-  },
-  {
    "id": 4,
    "title": "Lärdomsgatan 11 lgh 1003",
    "address": "Lärdomsgatan 11",
