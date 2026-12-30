@@ -55,24 +55,6 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=L%C3%A4rdomsgatan+11%2C+G%C3%B6teborg"
   },
   {
-   "id": 5,
-   "title": "Lärdomsgatan 11 lgh 1201",
-   "address": "Lärdomsgatan 11",
-   "area": "Lindholmen",
-   "lat": 57.7059336,
-   "lon": 11.936828,
-   "approximate": true,
-   "rent": 6522,
-   "rooms": 1.0,
-   "size": 26.0,
-   "furnished": true,
-   "move_in": "2027-02-01",
-   "apply_by": "2026-12-30",
-   "source": "SBS Studentbostäder",
-   "url": "https://sbsstudent.se/lediga-bostader/lardomsgatan-11-lgh-1201-2/",
-   "maps": "https://www.google.com/maps/search/?api=1&query=L%C3%A4rdomsgatan+11%2C+G%C3%B6teborg"
-  },
-  {
    "id": 6,
    "title": "Beryllgatan 102 lgh 1010",
    "address": "Beryllgatan 102",
