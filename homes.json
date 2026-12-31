@@ -55,24 +55,6 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=L%C3%A4rdomsgatan+11%2C+G%C3%B6teborg"
   },
   {
-   "id": 7,
-   "title": "Beryllgatan 104 lgh 1317",
-   "address": "Beryllgatan 104",
-   "area": "Västra Frölunda",
-   "lat": 57.6579746,
-   "lon": 11.8844185,
-   "approximate": false,
-   "rent": 6485,
-   "rooms": 1.0,
-   "size": 22.0,
-   "furnished": true,
-   "move_in": "2027-02-01",
-   "apply_by": "2026-12-31",
-   "source": "SBS Studentbostäder",
-   "url": "https://sbsstudent.se/lediga-bostader/beryllgatan-104-lgh-1317-2/",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Beryllgatan+104%2C+G%C3%B6teborg"
-  },
-  {
    "id": 8,
    "title": "Lärdomsgatan 11 lgh 1115",
    "address": "Lärdomsgatan 11",
