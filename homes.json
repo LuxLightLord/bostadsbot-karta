@@ -55,24 +55,6 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=L%C3%A4rdomsgatan+11%2C+G%C3%B6teborg"
   },
   {
-   "id": 6,
-   "title": "Beryllgatan 102 lgh 1010",
-   "address": "Beryllgatan 102",
-   "area": "Västra Frölunda",
-   "lat": 57.657542,
-   "lon": 11.883738,
-   "approximate": false,
-   "rent": 5497,
-   "rooms": 1.0,
-   "size": 22.0,
-   "furnished": null,
-   "move_in": "2027-02-01",
-   "apply_by": "2026-12-31",
-   "source": "SBS Studentbostäder",
-   "url": "https://sbsstudent.se/lediga-bostader/beryllgatan-102-lgh-1010-2/",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Beryllgatan+102%2C+G%C3%B6teborg"
-  },
-  {
    "id": 7,
    "title": "Beryllgatan 104 lgh 1317",
    "address": "Beryllgatan 104",
