@@ -1,42 +1,6 @@
 {
  "homes": [
   {
-   "id": 1,
-   "title": "Fabriksgatan 38-42",
-   "address": "Fabriksgatan 38",
-   "area": "Gårda",
-   "lat": 57.7013042,
-   "lon": 11.9937631,
-   "approximate": false,
-   "rent": 3699,
-   "rooms": 1.0,
-   "size": 10.0,
-   "furnished": true,
-   "move_in": "2027-03-01",
-   "apply_by": "2026-12-31",
-   "source": "Boplats",
-   "url": "https://boplats.se/objekt/1hand/6B2A7BA4FBA648595216B08B",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Fabriksgatan+38%2C+G%C3%B6teborg"
-  },
-  {
-   "id": 2,
-   "title": "Fabriksgatan 38-42",
-   "address": "Fabriksgatan 38",
-   "area": "Gårda",
-   "lat": 57.7013042,
-   "lon": 11.9937631,
-   "approximate": false,
-   "rent": 3699,
-   "rooms": 1.0,
-   "size": 10.0,
-   "furnished": true,
-   "move_in": "2027-04-01",
-   "apply_by": "2026-12-31",
-   "source": "Boplats",
-   "url": "https://boplats.se/objekt/1hand/6B2B89D8FC1C4F3DF342C379",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Fabriksgatan+38%2C+G%C3%B6teborg"
-  },
-  {
    "id": 4,
    "title": "Lärdomsgatan 11 lgh 1003",
    "address": "Lärdomsgatan 11",
