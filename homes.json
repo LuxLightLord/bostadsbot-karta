@@ -307,24 +307,6 @@
    "maps": "https://www.google.com/maps/search/?api=1&query=Volrat+Thamsgatan+16%2C+G%C3%B6teborg"
   },
   {
-   "id": 24,
-   "title": "Birger Jarlsgatan 9",
-   "address": "Birger Jarlsgatan 9",
-   "area": "Birger Jarl",
-   "lat": 57.6853328,
-   "lon": 11.9228861,
-   "approximate": true,
-   "rent": 8759,
-   "rooms": 2.0,
-   "size": 52.0,
-   "furnished": false,
-   "move_in": null,
-   "apply_by": null,
-   "source": "SGS Studentbostäder",
-   "url": "https://minasidor.sgs.se/market/residential/VQDg8TpJ8X7PKTcd9pPB4Mxb",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Birger+Jarlsgatan+9%2C+G%C3%B6teborg"
-  },
-  {
    "id": 25,
    "title": "Studiegången 7",
    "address": "Studiegången 7",
@@ -647,6 +629,24 @@
    "source": "SGS Studentbostäder",
    "url": "https://minasidor.sgs.se/market/residential/jPJ4qtGBX9Jqt7qdfFFpMFJd",
    "maps": "https://www.google.com/maps/search/?api=1&query=Carnegiegatan+18%2C+G%C3%B6teborg"
+  },
+  {
+   "id": 43,
+   "title": "Brahegatan 9",
+   "address": "Brahegatan 9",
+   "area": "Brahegatan",
+   "lat": 57.7305141,
+   "lon": 12.0127704,
+   "approximate": false,
+   "rent": 4994,
+   "rooms": 1.0,
+   "size": 20.0,
+   "furnished": true,
+   "move_in": null,
+   "apply_by": null,
+   "source": "SGS Studentbostäder",
+   "url": "https://minasidor.sgs.se/market/residential/whGKQpJRkWfpgkqMJWTcFtVx",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Brahegatan+9%2C+G%C3%B6teborg"
   }
  ]
 }
